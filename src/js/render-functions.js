@@ -3,7 +3,7 @@ import 'simplelightbox/dist/simple-lightbox.min.css';
 import 'loaders.css/loaders.min.css';
 
 const galleryEl = document.getElementById('gallery');
-const loaderWrap = document.getElementById('loader');
+const loaderWrap = document.querySelector('.loader');
 
 const lightbox = new SimpleLightbox('.gallery a', {
   captionsData: 'alt',

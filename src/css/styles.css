@@ -24,14 +24,12 @@
 .form button:active {
   transform: translateY(1px);
 }
-.loader-wrap {
+.loader {
   display: none;
   margin-bottom: 12px;
   border: 1px solid black;
 }
-.loader-wrap.is-visible {
-  display: block;
-}
+
 ul.gallery {
   list-style: none;
   padding: 0;
